@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Leads - Revenda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>📊 Gestão de Leads</h1>
+
+  <section class="card">
+    <h2>Cadastrar Lead</h2>
+    <form id="leadForm">
+      <input type="text" placeholder="Nome" id="nome" required />
+      <input type="text" placeholder="Telefone" id="telefone" required />
+      
+      <select id="origem">
+        <option value="visita presencial">Visita presencial</option>
+        <option value="telefone">Telefone</option>
+        <option value="WhatsApp">WhatsApp</option>
+        <option value="Instagram">Instagram</option>
+      </select>
+
+      <input type="text" placeholder="Veículo" id="veiculo" required />
+
+      <button type="submit">Criar Lead</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Leads</h2>
+    <div id="leads"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
